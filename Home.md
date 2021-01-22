@@ -1,1 +1,1 @@
-Welcome to the slenderman2 wiki!
+Bienvenido a la wiki de Slenderman !
